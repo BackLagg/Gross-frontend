@@ -1,0 +1,27 @@
+---
+description: Контекст и конвенции GrossTrack Frontend
+alwaysApply: true
+---
+
+# GrossTrack Frontend
+
+React + Vite + RTK Query + SCSS.
+
+## Архитектура
+
+- `src/store/api.ts` — RTK Query API slice, все эндпоинты здесь
+- `src/store/index.ts` — configureStore
+- `src/styles/` — `_variables.scss`, `global.scss`
+- Компонентные стили: `*.module.scss`
+
+## Конвенции
+
+- TypeScript strict, без inline-комментариев (только JSDoc)
+- Alias `@/` для импортов
+- HTTP только через RTK Query, не fetch напрямую
+- Proxy `/api` → backend :3000
+
+## Зависимости
+
+- `backend/` — REST API
+- `broker/` — не используется напрямую
