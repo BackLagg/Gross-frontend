@@ -10,9 +10,17 @@
     "lint": "eslint ."
   },
   "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/icons-material": "^9.2.0",
+    "@mui/material": "^9.2.0",
+    "@react-oauth/google": "^0.13.5",
     "@reduxjs/toolkit": "^2.5.0",
+    "i18next": "^26.3.6",
     "react": "^19.0.0",
+    "react-apple-signin-auth": "^1.2.1",
     "react-dom": "^19.0.0",
+    "react-i18next": "^17.0.11",
     "react-redux": "^9.2.0"
   },
   "devDependencies": {

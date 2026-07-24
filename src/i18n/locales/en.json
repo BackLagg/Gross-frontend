@@ -1,0 +1,128 @@
+{
+  "app": {
+    "title": "GrossTrack",
+    "subtitle": "Track expiry dates, calories, and home inventory"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "products": "Products",
+    "addProduct": "Add product",
+    "scan": "Scan",
+    "settings": "Settings",
+    "notifications": "Notifications",
+    "subscription": "Subscription"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "loading": "Loading...",
+    "refresh": "Refresh",
+    "search": "Search products",
+    "noData": "No data yet",
+    "actions": "Actions",
+    "close": "Close",
+    "confirm": "Confirm",
+    "loadFailed": "Failed to load data",
+    "loadFailedHint": "Check your connection and try again.",
+    "retry": "Retry"
+  },
+  "auth": {
+    "title": "Sign in",
+    "subtitle": "Continue with Google or Apple",
+    "provider": "Provider",
+    "google": "Google",
+    "apple": "Apple",
+    "or": "or",
+    "login": "Sign in",
+    "loggingIn": "Signing in...",
+    "required": "Sign in to access your inventory",
+    "loginFailed": "Sign in failed. Please try again.",
+    "configMissing": "Set VITE_GOOGLE_CLIENT_ID and/or VITE_APPLE_CLIENT_ID for OAuth.",
+    "continueWithApple": "Continue with Apple",
+    "heroTagline": "Manage home products — expiry dates, calories, and inventory in one place.",
+    "featureExpiry": "Expiry reminders",
+    "featureCalories": "Calorie tracking",
+    "featureInventory": "Home product inventory"
+  },
+  "dashboard": {
+    "inStock": "In stock",
+    "expiringSoon": "Expiring in 7 days",
+    "totalCalories": "Total kcal",
+    "backendOnline": "Backend online",
+    "backendOffline": "Backend offline"
+  },
+  "products": {
+    "title": "Product inventory",
+    "name": "Name",
+    "category": "Category",
+    "calories": "Calories",
+    "quantity": "Quantity",
+    "expiresAt": "Expiry date",
+    "source": "Source",
+    "status": "Status",
+    "empty": "Your inventory is empty. Add your first product.",
+    "deleteConfirm": "Delete this product?",
+    "sources": {
+      "manual": "Manual",
+      "scan": "AI scan",
+      "barcode": "Barcode"
+    },
+    "statuses": {
+      "in_stock": "In stock",
+      "consumed": "Consumed",
+      "discarded": "Discarded"
+    }
+  },
+  "productForm": {
+    "titleAdd": "Add product manually",
+    "titleEdit": "Edit product",
+    "saved": "Product saved",
+    "hint": "Fill in details or use scan/barcode on the Scan page."
+  },
+  "scan": {
+    "title": "Smart product capture",
+    "aiTitle": "AI label scan",
+    "barcodeTitle": "Barcode lookup",
+    "productHint": "Product hint (optional)",
+    "upload": "Upload photo",
+    "uploadHelp": "JPEG, PNG or WebP up to 5 MB",
+    "scanning": "Scanning...",
+    "scanButton": "Run AI scan",
+    "barcode": "Barcode",
+    "barcodeButton": "Lookup barcode",
+    "reviewRequired": "Low AI confidence. Please review and edit the product card.",
+    "scanSuccess": "Product created successfully.",
+    "scanFailed": "Scan failed. Try again or add manually."
+  },
+  "settings": {
+    "title": "Privacy & notifications",
+    "push": "Push notifications",
+    "inApp": "In-app notifications",
+    "reminderDays": "Remind N days before expiry",
+    "saved": "Settings saved"
+  },
+  "notifications": {
+    "title": "In-app notifications",
+    "empty": "No notifications yet",
+    "markRead": "Mark as read"
+  },
+  "subscription": {
+    "title": "Premium plans",
+    "locked": "Recommendations and personal meal plans are designed but disabled until monetization launch.",
+    "month": "month",
+    "emptyPlans": "Plans are not published yet",
+    "features": {
+      "premium_recommendations": "Premium recommendations",
+      "personal_meal_plans": "Personal meal plans",
+      "advanced_analytics": "Advanced analytics"
+    }
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "ru": "Russian"
+  }
+}

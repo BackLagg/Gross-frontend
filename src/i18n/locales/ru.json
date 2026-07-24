@@ -1,0 +1,128 @@
+{
+  "app": {
+    "title": "GrossTrack",
+    "subtitle": "Срок годности, калории и наличие продуктов дома"
+  },
+  "nav": {
+    "dashboard": "Обзор",
+    "products": "Продукты",
+    "addProduct": "Добавить",
+    "scan": "Сканирование",
+    "settings": "Настройки",
+    "notifications": "Уведомления",
+    "subscription": "Подписка"
+  },
+  "common": {
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "delete": "Удалить",
+    "edit": "Изменить",
+    "add": "Добавить",
+    "loading": "Загрузка...",
+    "refresh": "Обновить",
+    "search": "Поиск продуктов",
+    "noData": "Пока нет данных",
+    "actions": "Действия",
+    "close": "Закрыть",
+    "confirm": "Подтвердить",
+    "loadFailed": "Не удалось загрузить данные",
+    "loadFailedHint": "Проверьте подключение и попробуйте снова.",
+    "retry": "Повторить"
+  },
+  "auth": {
+    "title": "Вход",
+    "subtitle": "Войдите через Google или Apple",
+    "provider": "Провайдер",
+    "google": "Google",
+    "apple": "Apple",
+    "or": "или",
+    "login": "Войти",
+    "loggingIn": "Вход...",
+    "required": "Войдите, чтобы управлять запасами",
+    "loginFailed": "Не удалось войти. Попробуйте снова.",
+    "configMissing": "Задайте VITE_GOOGLE_CLIENT_ID и/или VITE_APPLE_CLIENT_ID для OAuth.",
+    "continueWithApple": "Продолжить с Apple",
+    "heroTagline": "Контролируйте продукты дома — сроки, калории и запасы в одном месте.",
+    "featureExpiry": "Напоминания о сроке годности",
+    "featureCalories": "Учёт калорийности",
+    "featureInventory": "Инвентарь продуктов дома"
+  },
+  "dashboard": {
+    "inStock": "В наличии",
+    "expiringSoon": "Истекают за 7 дней",
+    "totalCalories": "Сумма ккал",
+    "backendOnline": "Backend доступен",
+    "backendOffline": "Backend недоступен"
+  },
+  "products": {
+    "title": "Инвентарь продуктов",
+    "name": "Название",
+    "category": "Категория",
+    "calories": "Калории",
+    "quantity": "Количество",
+    "expiresAt": "Срок годности",
+    "source": "Источник",
+    "status": "Статус",
+    "empty": "Список пуст. Добавьте первый продукт.",
+    "deleteConfirm": "Удалить этот продукт?",
+    "sources": {
+      "manual": "Вручную",
+      "scan": "AI скан",
+      "barcode": "Штрихкод"
+    },
+    "statuses": {
+      "in_stock": "В наличии",
+      "consumed": "Съеден",
+      "discarded": "Выброшен"
+    }
+  },
+  "productForm": {
+    "titleAdd": "Ручное добавление",
+    "titleEdit": "Редактирование",
+    "saved": "Товар сохранён",
+    "hint": "Заполните поля или используйте сканирование на вкладке «Сканирование»."
+  },
+  "scan": {
+    "title": "Умное добавление",
+    "aiTitle": "AI скан этикетки",
+    "barcodeTitle": "Поиск по штрихкоду",
+    "productHint": "Подсказка по названию (необязательно)",
+    "upload": "Загрузить фото",
+    "uploadHelp": "JPEG, PNG или WebP до 5 МБ",
+    "scanning": "Сканирование...",
+    "scanButton": "Запустить AI скан",
+    "barcode": "Штрихкод",
+    "barcodeButton": "Найти по штрихкоду",
+    "reviewRequired": "Низкая уверенность AI. Проверьте и отредактируйте карточку.",
+    "scanSuccess": "Продукт успешно создан.",
+    "scanFailed": "Скан не удался. Попробуйте снова или добавьте вручную."
+  },
+  "settings": {
+    "title": "Приватность и уведомления",
+    "push": "Push уведомления",
+    "inApp": "In-app уведомления",
+    "reminderDays": "Напоминать за N дней",
+    "saved": "Настройки сохранены"
+  },
+  "notifications": {
+    "title": "In-app уведомления",
+    "empty": "Пока нет уведомлений",
+    "markRead": "Прочитано"
+  },
+  "subscription": {
+    "title": "Премиум-планы",
+    "locked": "Рекомендации и персональные планы готовы, но отключены до запуска монетизации.",
+    "month": "мес",
+    "emptyPlans": "Планы пока не опубликованы",
+    "features": {
+      "premium_recommendations": "Премиум рекомендации",
+      "personal_meal_plans": "Персональные планы",
+      "advanced_analytics": "Расширенная аналитика"
+    }
+  },
+  "language": {
+    "label": "Язык",
+    "en": "English",
+    "ru": "Русский"
+  }
+}

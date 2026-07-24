@@ -5,23 +5,25 @@ alwaysApply: true
 
 # GrossTrack Frontend
 
-React + Vite + RTK Query + SCSS.
+React + Vite + RTK Query + MUI + i18next.
 
 ## Архитектура
 
-- `src/store/api.ts` — RTK Query API slice, все эндпоинты здесь
-- `src/store/index.ts` — configureStore
-- `src/styles/` — `_variables.scss`, `global.scss`
-- Компонентные стили: `*.module.scss`
+- `src/components/` — UI секции (layout, dashboard, products, scan, settings)
+- `src/i18n/` — переводы `en.json`, `ru.json`
+- `src/theme/theme.ts` — MUI theme
+- `src/store/api.ts` — RTK Query endpoints
+- Desktop layout: sidebar + full-width main (`AppLayout`)
 
 ## Конвенции
 
-- TypeScript strict, без inline-комментариев (только JSDoc)
-- Alias `@/` для импортов
-- HTTP только через RTK Query, не fetch напрямую
+- UI только через MUI, без SCSS modules
+- Все тексты через `useTranslation()` / ключи i18n
+- HTTP через RTK Query
+- Protected queries: `skip: !isAuthenticated`
 - Proxy `/api` → backend :3000
 
-## Зависимости
+## i18n
 
-- `backend/` — REST API
-- `broker/` — не используется напрямую
+- Языки: `ru`, `en`
+- Переключатель в AppBar, persist в `localStorage.language`
