@@ -131,7 +131,7 @@ export function AppLayout({
             </IconButton>
           )}
           <Box sx={{ flex: 1 }} />
-          <Stack direction="row" spacing={1} alignItems="center">
+          <Stack direction="row" spacing={1} sx={{ alignItems: 'center' }}>
             <Typography variant="body2" color="text.secondary" sx={{ display: { xs: 'none', sm: 'block' } }}>
               {t('language.label')}:
             </Typography>

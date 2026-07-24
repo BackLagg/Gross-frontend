@@ -89,7 +89,7 @@ export function ScanSection() {
                 onChange={(event) => setProductHint(event.target.value)}
                 fullWidth
               />
-              <Stack direction={{ xs: 'column', sm: 'row' }} spacing={1} alignItems="center">
+              <Stack direction={{ xs: 'column', sm: 'row' }} spacing={1} sx={{ alignItems: 'center' }}>
                 <Button variant="outlined" component="label" startIcon={<CloudUploadOutlinedIcon />}>
                   {t('scan.upload')}
                   <input hidden type="file" accept="image/jpeg,image/png,image/webp" onChange={onFileChange} />

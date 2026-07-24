@@ -129,7 +129,7 @@ export function ProductFormSection({
                 onChange={(event) =>
                   setForm((prev) => ({ ...prev, expiresAt: event.target.value }))
                 }
-                InputLabelProps={{ shrink: true }}
+                slotProps={{ inputLabel: { shrink: true } }}
                 required
                 fullWidth
               />

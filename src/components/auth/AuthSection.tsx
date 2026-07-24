@@ -45,8 +45,8 @@ export function AuthSection({ onAuthenticated }: AuthSectionProps) {
   };
 
   return (
-    <Stack spacing={2.5} alignItems="center" sx={{ width: '100%' }}>
-      <Stack spacing={0.75} textAlign="center">
+    <Stack spacing={2.5} sx={{ width: '100%', alignItems: 'center' }}>
+      <Stack spacing={0.75} sx={{ textAlign: 'center' }}>
         <Typography variant="h5">{t('auth.title')}</Typography>
         <Typography color="text.secondary">{t('auth.subtitle')}</Typography>
       </Stack>
@@ -58,13 +58,13 @@ export function AuthSection({ onAuthenticated }: AuthSectionProps) {
       {errorMessage && <Alert severity="error">{errorMessage}</Alert>}
 
       {isLoading && (
-        <Stack direction="row" spacing={1} alignItems="center" justifyContent="center">
+        <Stack direction="row" spacing={1} sx={{ alignItems: 'center', justifyContent: 'center' }}>
           <CircularProgress size={20} />
           <Typography variant="body2">{t('auth.loggingIn')}</Typography>
         </Stack>
       )}
 
-      <Stack spacing={1.5} alignItems="center" sx={{ width: '100%' }}>
+      <Stack spacing={1.5} sx={{ width: '100%', alignItems: 'center' }}>
         {googleConfigured && (
           <Box
             sx={{
@@ -98,9 +98,13 @@ export function AuthSection({ onAuthenticated }: AuthSectionProps) {
           <Box sx={authRowCenterSx}>
             <Stack
               direction="row"
-              alignItems="center"
               spacing={1.5}
-              sx={{ width: AUTH_BUTTON_WIDTH, maxWidth: '100%', my: 0.5 }}
+              sx={{
+                width: AUTH_BUTTON_WIDTH,
+                maxWidth: '100%',
+                my: 0.5,
+                alignItems: 'center',
+              }}
             >
               <Box sx={{ flex: 1, borderTop: 1, borderColor: 'divider' }} />
               <Typography variant="caption" color="text.secondary" sx={{ flexShrink: 0 }}>
